@@ -1,0 +1,130 @@
+:root {
+  --pastel: #c89aa7;
+  --cream: #f7efe8;
+  --ink: #2c2e33;
+  --stroke: rgba(44, 46, 51, 0.08);
+  --shadow: 0 10px 30px rgba(17, 24, 39, 0.08);
+  --Titulo: "Great Vibes", cursive;
+  --texto: "Merriweather", serif;
+}
+
+.cta {
+  max-width: 1100px;
+  margin: clamp(20px, 5vw, 40px) auto 80px;
+  padding: 0 clamp(16px, 5vw, 24px);
+}
+
+.cta-grid {
+  display: grid;
+  gap: clamp(14px, 3vw, 24px);
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border: 1px solid var(--stroke);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: clamp(18px, 3vw, 26px);
+  text-align: center;
+}
+
+.card-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 10px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #f8eef2;
+  color: var(--pastel);
+  border: 1px solid var(--stroke);
+  font-size: 28px;
+}
+
+.card-title {
+  color: var(--pastel);
+  font-family: var(--texto);
+  font-size: clamp(24px, 4.5vw, 32px);
+  margin: 6px 0 6px;
+}
+
+.card-text {
+  color: var(--ink);
+  opacity: 0.8;
+  margin: 0 0 12px;
+  font-size: clamp(14px, 2.3vw, 16px);
+}
+
+/* Botones */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: var(--pastel);
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 8px 18px rgba(200, 154, 167, 0.25);
+  transition: transform 0.15s ease, filter 0.15s ease;
+  font-weight: 600;
+}
+.btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(0.97);
+}
+
+.btn-wa {
+  background: #25d366;
+  box-shadow: 0 8px 18px rgba(37, 211, 102, 0.25);
+  color: #0b2a15;
+}
+
+/* Banco */
+.bank {
+  margin-top: 8px;
+  text-align: left;
+  background: #fff;
+  border: 1px dashed var(--stroke);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.bank-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(44, 46, 51, 0.06);
+}
+.bank-row:last-child {
+  border-bottom: none;
+}
+
+.bank-label {
+  color: var(--pastel);
+  font-weight: 600;
+}
+.bank-value {
+  color: var(--ink);
+  word-break: break-all;
+  font-variant-numeric: tabular-nums;
+}
+
+.copy {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: #f8eef2;
+  color: var(--pastel);
+  border: 1px solid var(--stroke);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.copy:hover {
+  transform: scale(1.03);
+}

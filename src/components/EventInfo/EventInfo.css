@@ -1,0 +1,66 @@
+:root {
+  --pastel: #c89aa7;
+  --cream: #f7efe8;
+  --ink: #2c2e33;
+  --stroke: rgba(44, 46, 51, 0.08);
+  --shadow: 0 10px 30px rgba(17, 24, 39, 0.08);
+  --Titulo: "Great Vibes", cursive;
+  --texto: "Merriweather", serif;
+}
+.event-info {
+  background: white;
+  border-radius: 12px;
+  padding: 30px 20px;
+  max-width: 500px;
+  margin: 40px auto;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--stroke);
+  text-align: center;
+}
+
+.event-icon {
+  font-size: 40px;
+  color: var(--pastel);
+  margin-bottom: 8px;
+}
+
+.event-title {
+  font-family: var(--Titulo);
+  font-size: 34px;
+  color: var(--pastel);
+  margin: 0 0 14px;
+}
+
+.event-place {
+  font-family: var(--texto);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--pastel);
+  margin: 0 0 4px;
+}
+
+.event-date,
+.event-time,
+.event-address {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  color: var(--ink);
+  margin: 0;
+}
+
+.event-btn {
+  display: inline-block;
+  margin-top: 16px;
+  background: var(--pastel);
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.event-btn:hover {
+  background: #b67e8c;
+}

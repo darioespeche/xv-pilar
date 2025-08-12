@@ -1,0 +1,93 @@
+:root {
+  --pastel: #c89aa7;
+  --cream: #f7efe8;
+  --ink: #2c2e33;
+  --stroke: rgba(44, 46, 51, 0.08);
+  --shadow: 0 10px 30px rgba(17, 24, 39, 0.08);
+  --Titulo: "Great Vibes", cursive;
+  --texto: "Merriweather", serif;
+}
+
+.hero {
+  background: var(--cream);
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+/* Texto principal */
+.hero-text {
+  padding: clamp(30px, 6vw, 80px) 16px 80px;
+}
+.hero-text h1 {
+  font-family: var(--texto);
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--pastel);
+  font-size: 3.5rem;
+  margin: 6px 0 0;
+}
+.hero-text p {
+  font-family: var(--texto);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--pastel);
+  opacity: 0.85;
+  font-size: 1.2rem;
+  margin: 6px 0 0;
+}
+
+/* Foto vertical */
+.hero-photo {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.hero-photo img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 40%;
+  border-radius: 18px;
+  border: 1px solid var(--stroke);
+  box-shadow: var(--shadow);
+}
+
+/* Countdown */
+.countdown {
+  margin-top: 5px;
+  padding: 15px;
+}
+.countdown h3 {
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  font: 1.8rem;
+}
+.count-grid {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  max-width: 500px;
+  margin: 2px auto;
+}
+.count-box {
+  background: white;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid var(--pastel);
+}
+.count-box span {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--pastel);
+}
+.count-box small {
+  font-size: 10px;
+  color: var(--pastel);
+}

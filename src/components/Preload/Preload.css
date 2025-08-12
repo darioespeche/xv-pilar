@@ -1,0 +1,42 @@
+:root {
+  --pastel: #c89aa7;
+  --cream: #f7efe8;
+  --ink: #2c2e33;
+  --stroke: rgba(44, 46, 51, 0.08);
+  --shadow: 0 10px 30px rgba(17, 24, 39, 0.08);
+  --Titulo: "Great Vibes", cursive;
+  --texto: "Merriweather", serif;
+}
+
+.preload {
+  position: fixed;
+  inset: 0;
+  background: var(--cream);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeOut 0.6s ease forwards;
+  animation-delay: 1.3s;
+}
+
+.preload-title {
+  font-family: var(--texto);
+  font-size: clamp(28px, 8vw, 56px);
+  color: var(--pastel);
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}

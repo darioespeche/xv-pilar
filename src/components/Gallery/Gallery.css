@@ -1,0 +1,69 @@
+:root {
+  --pastel: #c89aa7;
+  --cream: #f7efe8;
+  --ink: #2c2e33;
+  --stroke: rgba(44, 46, 51, 0.08);
+  --shadow: 0 10px 30px rgba(17, 24, 39, 0.08);
+}
+
+/* Contenedor general */
+.gy {
+  max-width: 920px;
+  margin: clamp(18px, 4vw, 28px) auto;
+  padding: 0 clamp(16px, 5vw, 24px);
+}
+
+/* Ventana del carrusel */
+.gy-viewport {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--stroke);
+  box-shadow: var(--shadow);
+  background: #fff;
+}
+
+/* Pista */
+.gy-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.35s ease;
+  will-change: transform;
+}
+
+/* Cada slide: alto definido por aspect-ratio vertical */
+.gy-slide {
+  min-width: 100%;
+  margin: 0;
+  background: #fff;
+}
+
+.gy-slide img {
+  width: 100%;
+  aspect-ratio: 3 / 4; /* clave para tus 4000x6000 */
+  object-fit: cover;
+  object-position: center 40%;
+  display: block;
+}
+
+/* Dots */
+.gy-dots {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  padding: 12px 0;
+}
+.gy-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #e8d6dd;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, width 0.2s ease;
+}
+.gy-dot.active {
+  background: var(--pastel);
+  width: 22px;
+  border-radius: 999px;
+}
